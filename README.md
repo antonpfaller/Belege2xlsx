@@ -1,4 +1,4 @@
-# Belege2Xlsx
+# Belege2Xlsx (Anton Pfaller)
 
 Liest Fotos von Belegen (Kassenbons, Rechnungen, Screenshots) **offline** aus und erstellt eine Excel-Tabelle mit Titel, Steuer-Kategorie, Aussteller, Datum, Betrag und Gesamtsumme – gedacht als Vorbereitung für die Steuererklärung.
 

@@ -1,0 +1,10 @@
+# Python-Umgebung und Cache
+.venv/
+__pycache__/
+*.pyc
+
+# Private Daten: Belegfotos und Auswertungen nie hochladen
+Belege/*
+!Belege/.gitkeep
+*.xlsx
+~$*

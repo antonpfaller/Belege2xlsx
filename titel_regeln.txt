@@ -1,0 +1,176 @@
+﻿# Titel-Regeln für den Belegscanner
+# =================================
+# Format:   Suchbegriff1, Suchbegriff2 = Titel | Steuer-Kategorie
+#
+# - Kommt einer der Suchbegriffe im Beleg vor, wird der Titel verwendet.
+# - Passen mehrere Regeln, werden die Titel mit " / " verbunden.
+#   Die Steuer-Kategorie kommt von der ersten passenden Regel (Reihenfolge zählt).
+# - Groß-/Kleinschreibung ist egal. Gesucht wird nach Wortteilen:
+#   "kopfh" findet auch "Kopfhörer". Zu kurze Begriffe vermeiden
+#   ("Hort" würde auch in "Boxershorts" gefunden).
+# - Passt keine Regel, wird der Händler als Titel genommen.
+# - Die Kategorien sind nur eine Vorsortierung, keine Steuerberatung.
+#   "(prüfen)" heißt: nur absetzbar, wenn beruflich bzw. unter Bedingungen.
+
+# ---------------------------------------------------------------------------
+# WERBUNGSKOSTEN – Arbeitsmittel
+# ---------------------------------------------------------------------------
+Notebook, Laptop, Ultrabook, MacBook, ThinkPad = Laptop | Werbungskosten – Arbeitsmittel (prüfen)
+Tablet, iPad = Tablet | Werbungskosten – Arbeitsmittel (prüfen)
+Smartphone, Mobiltelefon, iPhone, Galaxy S = Smartphone | Werbungskosten – Arbeitsmittel (prüfen)
+Monitor, Bildschirm, Display-Port = Monitor | Werbungskosten – Arbeitsmittel (prüfen)
+Drucker, Multifunktionsgerät, Scanner = Drucker / Scanner | Werbungskosten – Arbeitsmittel (prüfen)
+Toner, Druckerpatrone, Tintenpatrone, Kopierpapier, Druckerpapier = Druckerzubehör | Werbungskosten – Arbeitsmittel (prüfen)
+Tastatur, Keyboard = Tastatur | Werbungskosten – Arbeitsmittel (prüfen)
+Computermaus, Funkmaus, Wireless Mouse, Maus = Maus | Werbungskosten – Arbeitsmittel (prüfen)
+Headset, Headphones, Kopfhörer, Kopfh, Earbuds = Kopfhörer / Headset | Werbungskosten – Arbeitsmittel (prüfen)
+Webcam = Webcam | Werbungskosten – Arbeitsmittel (prüfen)
+Dockingstation, Docking Station, USB-Hub, USB-C Hub = Dockingstation | Werbungskosten – Arbeitsmittel (prüfen)
+Festplatte, SSD, USB-Stick, Speicherkarte = Datenspeicher | Werbungskosten – Arbeitsmittel (prüfen)
+Router, WLAN-Repeater = Router / Netzwerk | Werbungskosten – Arbeitsmittel (prüfen)
+Software, Softwarelizenz, Lizenzschlüssel, Microsoft 365, Office 365, Adobe Creative Cloud = Software | Werbungskosten – Arbeitsmittel (prüfen)
+Schreibtisch, Stehpult, Höhenverstellbar = Schreibtisch | Werbungskosten – Arbeitsmittel (prüfen)
+Bürostuhl, Schreibtischstuhl, Drehstuhl = Bürostuhl | Werbungskosten – Arbeitsmittel (prüfen)
+Aktenschrank, Rollcontainer, Bücherregal = Büromöbel | Werbungskosten – Arbeitsmittel (prüfen)
+Schreibtischlampe, Arbeitsplatzleuchte = Schreibtischlampe | Werbungskosten – Arbeitsmittel (prüfen)
+Fachbuch, Fachliteratur, Fachzeitschrift, Lehrbuch = Fachliteratur | Werbungskosten – Arbeitsmittel (prüfen)
+Aktentasche, Laptoptasche, Notebooktasche, Laptoprucksack = Arbeitstasche | Werbungskosten – Arbeitsmittel (prüfen)
+Taschenrechner, Büromaterial, Ordner A4, Kugelschreiber = Büromaterial | Werbungskosten – Arbeitsmittel (prüfen)
+Werkzeugkoffer, Werkzeugset, Messgerät, Multimeter = Werkzeug | Werbungskosten – Arbeitsmittel (prüfen)
+
+# ---------------------------------------------------------------------------
+# WERBUNGSKOSTEN – Arbeitskleidung
+# ---------------------------------------------------------------------------
+Arbeitsschuhe, Sicherheitsschuhe, S3 Schuh, S1P = Arbeitsschuhe | Werbungskosten – Arbeitskleidung
+Arbeitshose, Arbeitsjacke, Latzhose, Bundhose = Arbeitskleidung | Werbungskosten – Arbeitskleidung
+Schutzkleidung, Warnweste, Schutzbrille, Gehörschutz, Schutzhandschuhe = Schutzausrüstung | Werbungskosten – Arbeitskleidung
+Uniform, Dienstkleidung, Kittel, Berufsbekleidung = Berufskleidung | Werbungskosten – Arbeitskleidung
+Reinigung Arbeitskleidung, Textilreinigung = Reinigung Berufskleidung | Werbungskosten – Arbeitskleidung (prüfen)
+
+# ---------------------------------------------------------------------------
+# WERBUNGSKOSTEN – Fortbildung
+# ---------------------------------------------------------------------------
+Seminar, Weiterbildung, Fortbildung, Lehrgang, Schulung, Workshop = Fortbildung | Werbungskosten – Fortbildung
+Kursgebühr, Teilnahmegebühr, Lehrgangsgebühr = Kursgebühr | Werbungskosten – Fortbildung
+Prüfungsgebühr, IHK-Prüfung, Zertifizierungsprüfung = Prüfung / Zertifikat | Werbungskosten – Fortbildung
+Studiengebühr, Semesterbeitrag, Fernstudium, Hochschule = Studium | Werbungskosten – Fortbildung (prüfen)
+Sprachkurs, Sprachschule = Sprachkurs | Werbungskosten – Fortbildung (prüfen)
+Meisterkurs, Meisterschule, Technikerschule = Meister-/Technikerschule | Werbungskosten – Fortbildung
+Fachkongress, Fachmesse, Kongress, Tagungsgebühr = Fachtagung | Werbungskosten – Fortbildung
+
+# ---------------------------------------------------------------------------
+# WERBUNGSKOSTEN – Fahrten, Reisen, Doppelte Haushaltsführung
+# ---------------------------------------------------------------------------
+Fahrkarte, Fahrschein, Bahnticket, Online-Ticket, Sparpreis, Flexpreis = Fahrkarte | Fahrt / Reise (prüfen)
+Bahncard, BahnCard = BahnCard | Fahrt / Reise (prüfen)
+Deutschlandticket, Jobticket, Monatskarte, Jahreskarte, Abo-Ticket = Monats-/Jahresticket | Fahrt / Reise (prüfen)
+Sitzplatzreservierung, Platzreservierung = Sitzplatzreservierung | Fahrt / Reise (prüfen)
+Flugticket, Boarding, Flugbuchung, Lufthansa, Eurowings, Ryanair, Condor = Flug | Fahrt / Reise (prüfen)
+Übernachtung, Hotelrechnung, Zimmerrechnung, Beherbergung = Übernachtung | Fahrt / Reise (prüfen)
+Taxi, Taxiquittung, FreeNow = Taxi | Fahrt / Reise (prüfen)
+Mietwagen, Autovermietung, Sixt, Europcar = Mietwagen | Fahrt / Reise (prüfen)
+Parkschein, HandyParken, Parkgebühr, Parkhaus, Parkticket, EasyPark = Parkgebühr | Fahrt / Reise (prüfen)
+Maut, Vignette, Autobahngebühr = Maut / Vignette | Fahrt / Reise (prüfen)
+Zweitwohnung, Doppelte Haushaltsführung = Zweitwohnung | Werbungskosten – Doppelte Haushaltsführung
+
+# ---------------------------------------------------------------------------
+# WERBUNGSKOSTEN – Sonstiges
+# ---------------------------------------------------------------------------
+Bewerbungsfoto, Bewerbungsmappe, Bewerbungsunterlagen = Bewerbungskosten | Werbungskosten – Bewerbung
+Gewerkschaft, IG Metall, ver.di, IG BCE, Mitgliedsbeitrag Berufsverband = Gewerkschaft / Berufsverband | Werbungskosten – Beiträge
+Kontoführungsgebühr, Kontoführungsentgelt = Kontoführung | Werbungskosten – Kontoführung
+Internetanschluss, DSL-, Glasfaser, Internet-Flat, Festnetz = Internet / Telefon | Werbungskosten – Telekommunikation (prüfen)
+Mobilfunk, Handyvertrag, Mobilfunkrechnung, Telekom Deutschland, Vodafone GmbH, Telefónica = Mobilfunk | Werbungskosten – Telekommunikation (prüfen)
+Umzugsunternehmen, Spedition, Umzugskarton, Umzugswagen = Umzug | Umzugskosten (prüfen)
+Steuerberater, Steuerberatung, Lohnsteuerhilfe, Lohnsteuerhilfeverein = Steuerberatung | Steuerberatungskosten
+Steuersoftware, WISO Steuer, SteuerSparErklärung, Taxfix, Smartsteuer = Steuersoftware | Steuerberatungskosten
+Rechtsanwalt Arbeitsrecht, Arbeitsgericht = Arbeitsrechtsstreit | Werbungskosten – Rechtskosten (prüfen)
+
+# ---------------------------------------------------------------------------
+# SONDERAUSGABEN
+# ---------------------------------------------------------------------------
+Spende, Spendenquittung, Zuwendungsbestätigung, Spendenbescheinigung = Spende | Sonderausgaben – Spende
+Mitgliedsbeitrag Partei, Parteispende = Parteispende | Sonderausgaben – Parteispende
+Kirchensteuer, Kirchgeld = Kirchensteuer | Sonderausgaben – Kirchensteuer
+Kindergarten, Kita-Gebühr, Kita Beitrag, Kinderkrippe, Kinderhort, Tagesmutter, Tagespflege, Kinderbetreuung, Ganztagsbetreuung = Kinderbetreuung | Sonderausgaben – Kinderbetreuung
+Schulgeld, Privatschule = Schulgeld | Sonderausgaben – Schulgeld
+Haftpflichtversicherung, Privathaftpflicht = Haftpflichtversicherung | Sonderausgaben – Versicherung
+Unfallversicherung = Unfallversicherung | Sonderausgaben – Versicherung (ggf. teilw. Werbungskosten)
+Berufsunfähigkeit, BU-Versicherung = Berufsunfähigkeitsversicherung | Sonderausgaben – Versicherung
+Risikolebensversicherung, Lebensversicherung = Lebensversicherung | Sonderausgaben – Versicherung
+Krankenversicherung, Krankenzusatzversicherung, Pflegeversicherung, Zahnzusatzversicherung = Kranken-/Pflegeversicherung | Sonderausgaben – Vorsorge
+Riester, Rürup, Basisrente = Altersvorsorge | Sonderausgaben – Vorsorge
+Rechtsschutzversicherung = Rechtsschutzversicherung | Versicherung (ggf. teilw. Werbungskosten)
+
+# ---------------------------------------------------------------------------
+# AUSSERGEWÖHNLICHE BELASTUNGEN – Krankheit
+# ---------------------------------------------------------------------------
+Zahnarzt, Zahnersatz, Zahnreinigung, Kieferorthopäd, Zahnklinik = Zahnarzt | Außergewöhnliche Belastung – Krankheit
+Brillenglas, Brillengläser, Gläser, Brillenfassung, Gleitsicht, Kontaktlinse = Brille / Sehhilfe | Außergewöhnliche Belastung – Krankheit (prüfen)
+Hörgerät, Hörakustik = Hörgerät | Außergewöhnliche Belastung – Krankheit
+Physiotherapie, Krankengymnastik, Physio, Ergotherapie, Logopädie, Manuelle Therapie = Therapie | Außergewöhnliche Belastung – Krankheit
+Heilpraktiker, Osteopath = Heilpraktiker / Osteopathie | Außergewöhnliche Belastung – Krankheit (prüfen)
+Apotheke, Rezeptgebühr, Zuzahlung, Privatrezept = Apotheke / Zuzahlung | Außergewöhnliche Belastung – Krankheit
+Arztrechnung, Privatrechnung, Liquidation, GOÄ, Praxis Dr = Arztrechnung | Außergewöhnliche Belastung – Krankheit
+Krankenhaus, Klinikum, Krankenhausaufenthalt = Krankenhaus | Außergewöhnliche Belastung – Krankheit
+Orthopädietechnik, Einlagen, Bandage, Sanitätshaus = Hilfsmittel | Außergewöhnliche Belastung – Krankheit
+Pflegedienst, Pflegeheim, Pflegeleistung = Pflege | Außergewöhnliche Belastung / Haushaltsnah (prüfen)
+Bestattung, Beerdigung, Grabstein = Bestattung | Außergewöhnliche Belastung (prüfen)
+
+# ---------------------------------------------------------------------------
+# KFZ (privat; nur bei beruflicher Nutzung relevant)
+# ---------------------------------------------------------------------------
+Fahrzeugrechnung, Fahrzeugpreis = Fahrzeugkauf | Kfz (prüfen)
+Bremssattel, Bremsbel, Bremsscheibe, Ölwechsel, Auspuff, Kupplung, Zahnriemen, Stoßdämpfer = Kfz-Reparatur | Kfz (prüfen)
+Inspektion lt. Herstellervorgabe, Fahrzeuginspektion = Kfz-Inspektion | Kfz (prüfen)
+Reifenwechsel, Sommerreifen, Winterreifen, Allwetterreifen, Räderwechsel = Reifen | Kfz (prüfen)
+Hauptuntersuchung, HU/AU, TÜV-Gebühr, Abgasuntersuchung = Hauptuntersuchung | Kfz (prüfen)
+Super E10, Super E5, SuperPlus, Diesel, Kraftstoff, Tankstelle = Tanken | Kfz (prüfen)
+Ladesäule, Ladevorgang, kWh Laden = Laden E-Auto | Kfz (prüfen)
+Kfz-Versicherung, Kfz-Haftpflicht, Teilkasko, Vollkasko = Kfz-Versicherung | Sonderausgaben – Versicherung (nur Haftpflichtanteil)
+Waschanlage, Autowäsche = Autowäsche | Kfz (prüfen)
+
+# ---------------------------------------------------------------------------
+# HANDWERKERLEISTUNGEN (§ 35a EStG – nur Arbeitskosten, unbar bezahlt)
+# ---------------------------------------------------------------------------
+Malerarbeiten, Malerbetrieb, Tapezier, Lackierarbeiten = Malerarbeiten | Handwerkerleistung
+Fliesenleger, Fliesenarbeiten, Fliesen verlegen = Fliesenarbeiten | Handwerkerleistung
+Sanitär, Installateur, Badsanierung, Rohrreinigung = Sanitärarbeiten | Handwerkerleistung
+Heizungswartung, Heizungsbauer, Heizungsreparatur, Thermenwartung, Brennerwartung = Heizung | Handwerkerleistung
+Elektroinstallation, Elektriker, Elektrobetrieb, E-Check = Elektroarbeiten | Handwerkerleistung
+Dachdecker, Dachreparatur, Dachrinne, Spengler = Dacharbeiten | Handwerkerleistung
+Schornsteinfeger, Kaminkehrer, Feuerstättenschau = Schornsteinfeger | Handwerkerleistung
+Schreinerei, Tischlerei, Zimmerei, Schreinerarbeiten = Schreiner / Zimmerer | Handwerkerleistung
+Schlüsseldienst, Schlosserei = Schlüsseldienst / Schlosser | Handwerkerleistung
+Bodenleger, Parkett, Laminat verlegen, Teppichboden verlegen = Bodenarbeiten | Handwerkerleistung
+Fensterbau, Fenstermontage, Rollladen, Jalousien Montage = Fenster / Rollläden | Handwerkerleistung
+Gerätereparatur, Waschmaschinenreparatur, Kundendienst vor Ort, Anfahrtspauschale = Reparatur vor Ort | Handwerkerleistung (prüfen)
+Pflasterarbeiten, Gartenbau, Landschaftsbau, Zaunbau = Garten- / Pflasterarbeiten | Handwerkerleistung
+Montage, Aufbauservice, Küchenmontage = Montage | Handwerkerleistung (prüfen)
+
+# ---------------------------------------------------------------------------
+# HAUSHALTSNAHE DIENSTLEISTUNGEN (§ 35a EStG)
+# ---------------------------------------------------------------------------
+Reinigungskraft, Haushaltshilfe, Putzhilfe, Haushaltsreinigung = Haushaltshilfe | Haushaltsnahe Dienstleistung
+Gebäudereinigung, Treppenhausreinigung, Fensterreinigung, Glasreinigung = Gebäudereinigung | Haushaltsnahe Dienstleistung
+Winterdienst, Schneeräumung, Streudienst = Winterdienst | Haushaltsnahe Dienstleistung
+Hausmeister, Hausmeisterservice = Hausmeister | Haushaltsnahe Dienstleistung
+Gartenpflege, Rasenmähen, Heckenschnitt, Baumpflege, Grünpflege = Gartenpflege | Haushaltsnahe Dienstleistung
+Hundesitter, Tierbetreuung, Gassi-Service = Tierbetreuung | Haushaltsnahe Dienstleistung
+Nebenkostenabrechnung, Betriebskostenabrechnung, Hausgeldabrechnung = Nebenkostenabrechnung | Haushaltsnah / Handwerker (Anteile prüfen)
+
+# ---------------------------------------------------------------------------
+# PRIVAT (in der Regel nicht absetzbar)
+# ---------------------------------------------------------------------------
+Personalausweis = Gebühr Personalausweis | Privat
+Reisepass = Gebühr Reisepass | Privat
+Führerschein = Gebühr Führerschein | Privat
+Schuhe, Sneaker, Stiefel = Schuhe | Privat
+Hemd, Pullover, Boxershorts, T-Shirt, Hose, Jacke, Mantel, Bluse, Socken = Kleidung | Privat
+Wandkalender, Fotokalender, Fotobuch, Fotoabzüge = Fotokalender / Fotobuch | Privat
+Fernseher, Smart TV, OLED, Soundbar, Spielkonsole, PlayStation, Xbox, Nintendo = Unterhaltungselektronik | Privat
+Lebensmittel, Supermarkt, Getränke = Lebensmittel | Privat
+Restaurant, Bewirtung, Speisen und Getränke = Restaurant / Bewirtung | Privat (beruflich prüfen)
+Kino, Konzert, Eintrittskarte, Ticketmaster, Eventim = Freizeit / Tickets | Privat
+Fitnessstudio, Mitgliedsbeitrag Fitness = Fitnessstudio | Privat
+Netflix, Spotify, Disney+, Amazon Prime, DAZN = Streaming-Abo | Privat

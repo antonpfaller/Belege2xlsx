@@ -1,11 +1,16 @@
 @echo off
 setlocal
 chcp 65001 >nul
-cd /d "%~dp0"
+rem pushd statt cd: funktioniert auch auf Netzlaufwerken (\\NAS\...),
+rem Windows vergibt dafuer voruebergehend einen Laufwerksbuchstaben.
+pushd "%~dp0"
 title Belegscanner
 
-set "VPY=%~dp0.venv\Scripts\python.exe"
-set "VPYW=%~dp0.venv\Scripts\pythonw.exe"
+rem Python-Umgebung lokal auf diesem PC ablegen (schnell, auch wenn das
+rem Programm auf einer NAS oder einem USB-Stick liegt).
+set "VENV=%LOCALAPPDATA%\Belegscanner\.venv"
+set "VPY=%VENV%\Scripts\python.exe"
+set "VPYW=%VENV%\Scripts\pythonw.exe"
 if exist "%VPY%" goto pruefen
 
 echo Erster Start: Einrichtung wird vorbereitet (einmalig, ca. 1-2 Minuten) ...
@@ -20,14 +25,14 @@ echo Bitte Python von https://www.python.org/downloads/ installieren
 echo und bei der Installation "Add python.exe to PATH" anhaken.
 echo Danach diese Datei erneut starten.
 pause
-goto :eof
+goto ende
 
 :venv
-%PY% -m venv "%~dp0.venv"
+%PY% -m venv "%VENV%"
 if errorlevel 1 (
   echo FEHLER: Python-Umgebung konnte nicht angelegt werden.
   pause
-  goto :eof
+  goto ende
 )
 
 :pruefen
@@ -38,15 +43,18 @@ echo Benoetigte Pakete werden installiert (Internet noetig, nur beim ersten Mal)
 if errorlevel 1 (
   echo FEHLER: Pakete konnten nicht installiert werden. Internetverbindung pruefen.
   pause
-  goto :eof
+  goto ende
 )
 "%VPY%" -m pip install --disable-pip-version-check -q pillow-heif >nul 2>nul
 "%VPY%" -c "import tkinter" >nul 2>nul
 if errorlevel 1 (
   echo FEHLER: tkinter fehlt. Python neu installieren und "tcl/tk and IDLE" anhaken.
   pause
-  goto :eof
+  goto ende
 )
 
 :start
 start "" "%VPYW%" "%~dp0belegscanner.py"
+
+:ende
+popd

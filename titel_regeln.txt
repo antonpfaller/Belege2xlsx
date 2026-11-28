@@ -9,6 +9,7 @@
 #   "kopfh" findet auch "Kopfhörer". Zu kurze Begriffe vermeiden
 #   ("Hort" würde auch in "Boxershorts" gefunden).
 # - Passt keine Regel, wird der Händler als Titel genommen.
+# - Händler stehen ganz unten im Abschnitt [Händler].
 # - Die Kategorien sind nur eine Vorsortierung, keine Steuerberatung.
 #   "(prüfen)" heißt: nur absetzbar, wenn beruflich bzw. unter Bedingungen.
 
@@ -227,3 +228,76 @@ Restaurant, Bewirtung, Speisen und Getränke = Restaurant / Bewirtung | Privat (
 Kino, Konzert, Eintrittskarte, Ticketmaster, Eventim = Freizeit / Tickets | Privat
 Fitnessstudio, Mitgliedsbeitrag Fitness = Fitnessstudio | Privat
 Netflix, Spotify, Disney+, Amazon Prime, DAZN = Streaming-Abo | Privat
+
+# ---------------------------------------------------------------------------
+# HÄNDLER
+# Bekannte Händler werden als „Aussteller“ erkannt, auch wenn ihr Logo
+# schlecht lesbar ist. Ein Name pro Zeile. Der Händler bestimmt nur die
+# Spalte „Aussteller“, nicht Titel oder Kategorie.
+# Kurze Namen (unter 5 Zeichen) müssen als eigenes Wort vorkommen.
+# ---------------------------------------------------------------------------
+[Händler]
+Media Markt
+Saturn
+Amazon
+Rewe
+Edeka
+Aldi
+Lidl
+Kaufland
+Penny
+Norma
+dm-drogerie
+Rossmann
+Müller
+Obi
+Bauhaus
+Hornbach
+Toom
+Hagebau
+Ikea
+Fressnapf
+Decathlon
+Thalia
+Hugendubel
+Conrad
+Cyberport
+Apple
+Fielmann
+Apollo
+Aral
+Shell
+Esso
+Deutsche Bahn
+Peek & Cloppenburg
+Uniqlo
+Zalando
+About You
+Otto
+H&M
+Zara
+C&A
+Breuninger
+Galeria
+Tchibo
+eBay
+Saal Digital
+CEWE
+Telekom
+Vodafone
+HandyParken
+MVG
+Douglas
+Expert
+Euronics
+Notebooksbilliger
+Alternate
+BayWa
+Raiffeisen
+Maschinenring
+SVLFG
+Stihl
+Husqvarna
+Landi
+Agravis
+Kramp

@@ -267,6 +267,8 @@ def lade_titel_regeln(text):
     regeln = []
     for zeile in text.splitlines():
         zeile = zeile.strip()
+        if zeile.startswith("[") and zeile.endswith("]"):
+            break  # ab hier folgen andere Abschnitte (z.B. [Händler])
         if not zeile or zeile.startswith("#") or "=" not in zeile:
             continue
         links, rechts = zeile.split("=", 1)
@@ -291,6 +293,7 @@ STANDARD_REGELN = '''\
 #   "kopfh" findet auch "Kopfhörer". Zu kurze Begriffe vermeiden
 #   ("Hort" würde auch in "Boxershorts" gefunden).
 # - Passt keine Regel, wird der Händler als Titel genommen.
+# - Händler stehen ganz unten im Abschnitt [Händler].
 # - Die Kategorien sind nur eine Vorsortierung, keine Steuerberatung.
 #   "(prüfen)" heißt: nur absetzbar, wenn beruflich bzw. unter Bedingungen.
 
@@ -509,6 +512,79 @@ Restaurant, Bewirtung, Speisen und Getränke = Restaurant / Bewirtung | Privat (
 Kino, Konzert, Eintrittskarte, Ticketmaster, Eventim = Freizeit / Tickets | Privat
 Fitnessstudio, Mitgliedsbeitrag Fitness = Fitnessstudio | Privat
 Netflix, Spotify, Disney+, Amazon Prime, DAZN = Streaming-Abo | Privat
+
+# ---------------------------------------------------------------------------
+# HÄNDLER
+# Bekannte Händler werden als „Aussteller“ erkannt, auch wenn ihr Logo
+# schlecht lesbar ist. Ein Name pro Zeile. Der Händler bestimmt nur die
+# Spalte „Aussteller“, nicht Titel oder Kategorie.
+# Kurze Namen (unter 5 Zeichen) müssen als eigenes Wort vorkommen.
+# ---------------------------------------------------------------------------
+[Händler]
+Media Markt
+Saturn
+Amazon
+Rewe
+Edeka
+Aldi
+Lidl
+Kaufland
+Penny
+Norma
+dm-drogerie
+Rossmann
+Müller
+Obi
+Bauhaus
+Hornbach
+Toom
+Hagebau
+Ikea
+Fressnapf
+Decathlon
+Thalia
+Hugendubel
+Conrad
+Cyberport
+Apple
+Fielmann
+Apollo
+Aral
+Shell
+Esso
+Deutsche Bahn
+Peek & Cloppenburg
+Uniqlo
+Zalando
+About You
+Otto
+H&M
+Zara
+C&A
+Breuninger
+Galeria
+Tchibo
+eBay
+Saal Digital
+CEWE
+Telekom
+Vodafone
+HandyParken
+MVG
+Douglas
+Expert
+Euronics
+Notebooksbilliger
+Alternate
+BayWa
+Raiffeisen
+Maschinenring
+SVLFG
+Stihl
+Husqvarna
+Landi
+Agravis
+Kramp
 '''
 
 
@@ -821,6 +897,19 @@ def finde_bilder(ordner):
                   if p.is_file() and p.suffix.lower() in BILD_ENDUNGEN)
 
 
+def lade_haendler(text):
+    """Namen aus dem Abschnitt [Händler], ein Name pro Zeile."""
+    namen, aktiv = [], False
+    for zeile in text.splitlines():
+        zeile = zeile.strip()
+        if zeile.startswith("[") and zeile.endswith("]"):
+            aktiv = zeile[1:-1].strip().lower() in ("händler", "haendler")
+            continue
+        if aktiv and zeile and not zeile.startswith("#"):
+            namen.append(zeile)
+    return namen
+
+
 def lade_regeln():
     """Eingebaute Regeln; liegt eine titel_regeln.txt daneben, wird diese genommen."""
     global TITEL_REGELN
@@ -828,6 +917,10 @@ def lade_regeln():
     text = (extern.read_text(encoding="utf-8-sig") if extern.is_file()
             else STANDARD_REGELN)
     TITEL_REGELN = lade_titel_regeln(text)
+    global BEKANNTE_HAENDLER
+    haendler = lade_haendler(text)
+    if haendler:  # Liste aus der Datei ersetzt die eingebaute
+        BEKANNTE_HAENDLER = haendler
 
 
 async def lese_beleg(ocr, pfad, tmp):

@@ -118,6 +118,59 @@ Pflegedienst, Pflegeheim, Pflegeleistung = Pflege | Außergewöhnliche Belastung
 Bestattung, Beerdigung, Grabstein = Bestattung | Außergewöhnliche Belastung (prüfen)
 
 # ---------------------------------------------------------------------------
+# LAND- UND FORSTWIRTSCHAFT (Anlage L – Betriebsausgaben)
+# Hinweis: Wird der Forst-Gewinn pauschal nach § 51 EStDV ermittelt,
+# sind einzelne Forst-Ausgaben in der Regel bereits abgegolten (prüfen).
+# ---------------------------------------------------------------------------
+
+# Pflanzenbau: Saatgut, Dünger, Pflanzenschutz
+Saatgut, Saatkartoffel, Saatmais, Saatweizen, Saatgerste, Zwischenfrucht, Gründüngung, Grassamen, Kleegras = Saatgut | Land-/Forstwirtschaft – Pflanzenbau
+Mineraldünger, Düngemittel, Volldünger, Kalkammonsalpeter, Harnstoffdünger, Kornkali, Kieserit, Düngekalk, Kohlensaurer Kalk, Branntkalk, Phosphatdünger = Dünger | Land-/Forstwirtschaft – Pflanzenbau
+Pflanzenschutzmittel, Fungizid, Herbizid, Insektizid, Akarizid, Spritzmittel, Netzmittel, Beizmittel, Wachstumsregler = Pflanzenschutzmittel | Land-/Forstwirtschaft – Pflanzenbau
+Bodenuntersuchung, Bodenprobe, Nmin-Untersuchung = Bodenuntersuchung | Land-/Forstwirtschaft – Pflanzenbau
+Siliermittel, Silofolie, Unterziehfolie, Stretchfolie, Netzwickel, Pressengarn, Bindegarn, Siloschutzgitter = Silage- / Erntematerial | Land-/Forstwirtschaft – Pflanzenbau
+Hagelversicherung, Vereinigte Hagel, Ernteversicherung, Mehrgefahrenversicherung = Hagel- / Ernteversicherung | Land-/Forstwirtschaft – Versicherung
+
+# Hopfenbau (Hallertau)
+Aufleitdraht, Steigdraht, Hopfendraht, Hopfengerüst, Gerüstanker, Gerüstreparatur, Ankerdraht = Hopfengerüst / Draht | Land-/Forstwirtschaft – Hopfenbau
+Hopfenfechser, Hopfenpflanzen, Hopfenrebe, Hopfensetzling = Hopfenpflanzgut | Land-/Forstwirtschaft – Hopfenbau
+Hopfendarre, Hopfentrocknung, Darrheizöl, Hopfenpresse, Hopfensack, Ballentuch = Hopfentrocknung / Verpackung | Land-/Forstwirtschaft – Hopfenbau
+Hopfenpflückmaschine, Pflückmaschine, Reißmaschine, Hopfenschlepper, Gebläsespritze = Hopfentechnik | Land-/Forstwirtschaft – Hopfenbau
+Hopfenpflanzerverband, Hopfenring, HVG Hopfenverwertung, Gesellschaft für Hopfenforschung = Hopfen-Verbände | Land-/Forstwirtschaft – Beiträge
+
+# Maschinen, Treibstoff, Werkstatt
+Schlepper, Traktor, Landmaschine, Landtechnik, Agrartechnik, Fendt, John Deere, Claas, Deutz-Fahr, Massey Ferguson, Case IH, New Holland, Steyr Traktor = Landmaschine / Schlepper | Land-/Forstwirtschaft – Maschinen
+Hydrauliköl, Hydraulikschlauch, Getriebeöl, Zapfwelle, Gelenkwelle, Oberlenker, Unterlenker, Mähmesser, Zinken, Kreiselegge, Grubber, Sämaschine, Pflugschar, Mähwerk, Kreiselheuer, Schwader, Ladewagen, Güllefass = Landmaschinen-Ersatzteile | Land-/Forstwirtschaft – Maschinen
+Agrardiesel, Agrardieselrückvergütung, Hoftankstelle = Agrardiesel | Land-/Forstwirtschaft – Maschinen
+Lohnunternehmer, Lohnarbeiten, Mähdrusch, Drescharbeiten, Häckseln, Ballenpressen, Gülleausbringung, Schleppschlauch, Maisernte = Lohnunternehmer | Land-/Forstwirtschaft – Dienstleistungen
+Maschinenring, Betriebshilfe, Maschinenmiete = Maschinenring / Betriebshilfe | Land-/Forstwirtschaft – Dienstleistungen
+
+# Tierhaltung
+Futtermittel, Mineralfutter, Kraftfutter, Milchleistungsfutter, Kälberfutter, Milchaustauscher, Ferkelfutter, Legehennenfutter, Lecksteine, Viehsalz = Futtermittel | Land-/Forstwirtschaft – Tierhaltung
+Tierarztrechnung, Tierärztliche Leistung, Bestandsbetreuung, Klauenpflege, Besamung, Rinderbesamung, Trächtigkeitsuntersuchung = Tierarzt / Tiergesundheit | Land-/Forstwirtschaft – Tierhaltung (prüfen)
+Ohrmarke, HIT-Datenbank, Tierseuchenkasse, Tierkörperbeseitigung, Milchleistungsprüfung, LKV = Tierkennzeichnung / Tierseuchenkasse | Land-/Forstwirtschaft – Tierhaltung
+Melkzeug, Zitzenbecher, Zitzendip, Melkanlage, Milchfilter, Euterpflege, Stalldesinfektion, Einstreu, Stroh-Pellets, Liegeboxenmatte = Stall- / Melkbedarf | Land-/Forstwirtschaft – Tierhaltung
+Weidezaun, Weidezaungerät, Litze, Weidezaunpfahl, Viehtränke, Weidetränke = Weidezaun / Tränke | Land-/Forstwirtschaft – Tierhaltung
+
+# Forstwirtschaft
+Motorsäge, Kettensäge, Sägekette, Führungsschiene, Kettenöl, Sägekettenöl, Sonderkraftstoff, Alkylatbenzin, Aspen = Motorsäge / Zubehör | Land-/Forstwirtschaft – Forst
+Schnittschutzhose, Schnittschutzjacke, Schnittschutz, Forsthelm, Forstschutzhelm, Helmkombination, Forststiefel, Schnittschutzstiefel, Signaljacke = Forst-Schutzausrüstung | Land-/Forstwirtschaft – Forst
+Fällheber, Spaltaxt, Spalthammer, Fällkeil, Wendehaken, Sappie, Forstseilwinde, Seilwinde, Rückewagen, Holzspalter, Brennholzsäge, Wippsäge = Forstwerkzeug / Forsttechnik | Land-/Forstwirtschaft – Forst
+Forstpflanzen, Forstbaumschule, Waldpflanzen, Setzlinge, Wuchshülle, Verbissschutz, Fegeschutz, Wildschutzzaun, Kulturzaun, Pflanzhaue = Forstpflanzen / Waldschutz | Land-/Forstwirtschaft – Forst
+Rückearbeiten, Holzrücken, Harvester, Forwarder, Forstunternehmer, Holzeinschlag, Holzaufarbeitung, Käferholz, Borkenkäfer, Polterschutz = Holzernte / Forstunternehmer | Land-/Forstwirtschaft – Forst
+Waldbesitzervereinigung, Forstbetriebsgemeinschaft, Forstliche Vereinigung, Waldbauernvereinigung = WBV / FBG | Land-/Forstwirtschaft – Beiträge
+Forstwegebau, Wegeinstandsetzung, Waldweg, Schotter Forstweg = Forstwegebau | Land-/Forstwirtschaft – Forst
+
+# Betrieb allgemein: Beiträge, Versicherungen, Pacht, Gebäude
+SVLFG, Landwirtschaftliche Berufsgenossenschaft, Alterskasse für Landwirte, Landwirtschaftliche Krankenkasse, Beitragsbescheid SVLFG = SVLFG-Beitrag | Land-/Forstwirtschaft – Beiträge (prüfen)
+Bauernverband, Bayerischer Bauernverband, BBV-Beitrag, Erzeugergemeinschaft, Erzeugerring, Wasser- und Bodenverband, Jagdgenossenschaft = Verbands- / Mitgliedsbeitrag | Land-/Forstwirtschaft – Beiträge
+Landpacht, Pachtzins, Pachtvertrag, Flächenpacht, Jagdpacht = Pacht | Land-/Forstwirtschaft – Pacht
+Grundsteuer A = Grundsteuer A | Land-/Forstwirtschaft – Grundbesitz
+Maschinenversicherung, Gebäudeversicherung Hof, Betriebshaftpflicht, Tierhalterhaftpflicht, Waldbrandversicherung = Betriebsversicherung | Land-/Forstwirtschaft – Versicherung
+Landwirtschaftliche Buchstelle, Buchstelle, Agrarbuchführung, Landwirtschaftsberatung, Pflanzenschutz-Sachkunde = Buchstelle / Beratung | Land-/Forstwirtschaft – Beratung
+Maschinenhalle, Stallbau, Fahrsilo, Güllegrube, Gärrestlager, Hallentor, Stalltür = Betriebsgebäude | Land-/Forstwirtschaft – Gebäude (prüfen)
+
+# ---------------------------------------------------------------------------
 # KFZ (privat; nur bei beruflicher Nutzung relevant)
 # ---------------------------------------------------------------------------
 Fahrzeugrechnung, Fahrzeugpreis = Fahrzeugkauf | Kfz (prüfen)

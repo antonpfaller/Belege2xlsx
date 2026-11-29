@@ -996,6 +996,14 @@ def main_konsole(ordner_arg):
 # Grafische Oberflaeche (Tkinter)
 # ===========================================================================
 
+# Personalisierung
+PROGRAMM = "Belege2xlsx"
+AUTOR = "Anton Pfaller"
+VERSION = "1.0"
+UNTERTITEL = "Belegfotos offline auslesen und als Excel-Tabelle ausgeben"
+GITHUB = "https://github.com/antonpfaller/Belege2xlsx"
+FARBE = "#1F4E78"
+
 SPALTEN = ("titel", "kategorie", "aussteller", "datum", "betrag", "hinweis",
            "datei")
 UEBERSCHRIFT = {"titel": "Titel", "kategorie": "Steuer-Kategorie",
@@ -1040,8 +1048,8 @@ def lies_datum(text):
 class App(tk.Tk):
     def __init__(self):
         super().__init__()
-        self.title("Belegscanner")
-        self.geometry("1300x620")
+        self.title(f"{PROGRAMM} – von {AUTOR}")
+        self.geometry("1300x680")
         self.minsize(800, 400)
         self.ergebnisse = []
         start = Path(__file__).with_name("Belege")
@@ -1061,6 +1069,20 @@ class App(tk.Tk):
         stil.configure("Treeview", rowheight=26, font=("Segoe UI", 10))
         stil.configure("Treeview.Heading", font=("Segoe UI", 10, "bold"))
         stil.configure("Summe.TLabel", font=("Segoe UI", 12, "bold"))
+
+        # Kopfbereich mit Programmname und Autor
+        kopf = tk.Frame(self, bg=FARBE)
+        kopf.pack(fill="x")
+        tk.Label(kopf, text=PROGRAMM, bg=FARBE, fg="white",
+                 font=("Segoe UI", 18, "bold")).pack(side="left", padx=(14, 10), pady=10)
+        tk.Label(kopf, text=UNTERTITEL, bg=FARBE, fg="#D6E4F0",
+                 font=("Segoe UI", 10)).pack(side="left", pady=(16, 10))
+        ueber = tk.Label(kopf, text="ⓘ Über", bg=FARBE, fg="white", cursor="hand2",
+                         font=("Segoe UI", 10, "underline"))
+        ueber.pack(side="right", padx=14)
+        ueber.bind("<Button-1>", lambda _: self.ueber_anzeigen())
+        tk.Label(kopf, text=f"von {AUTOR}", bg=FARBE, fg="white",
+                 font=("Segoe UI", 11, "italic")).pack(side="right", padx=4)
 
         oben = ttk.Frame(self, padding=10)
         oben.pack(fill="x")
@@ -1093,6 +1115,11 @@ class App(tk.Tk):
                              "„Datei“ öffnet das Foto.",
                   foreground="#666", padding=(10, 4)).pack(fill="x")
 
+        fuss = ttk.Label(self, text=f"{PROGRAMM} v{VERSION}  ·  © {dt.date.today().year} "
+                                    f"{AUTOR}  ·  läuft komplett offline",
+                         foreground="#888", font=("Segoe UI", 8), anchor="center")
+        fuss.pack(side="bottom", fill="x", pady=(0, 4))
+
         unten = ttk.Frame(self, padding=10)
         unten.pack(fill="x")
         self.fortschritt = ttk.Progressbar(unten, length=220,
@@ -1107,6 +1134,19 @@ class App(tk.Tk):
                   style="Summe.TLabel").pack(side="right", padx=15)
 
     # ------------------------------------------------------------ Aktionen
+    def ueber_anzeigen(self):
+        if messagebox.askyesno(
+                f"Über {PROGRAMM}",
+                f"{PROGRAMM} – Version {VERSION}\n"
+                f"Entwickelt von {AUTOR}\n\n"
+                f"{UNTERTITEL}.\n"
+                "Texterkennung über die Windows-OCR, keine Daten verlassen den PC.\n\n"
+                "Hinweis: Die Steuer-Kategorien sind eine automatische Vorsortierung "
+                "und keine Steuerberatung.\n\n"
+                "Projektseite auf GitHub öffnen?"):
+            import webbrowser
+            webbrowser.open(GITHUB)
+
     def ordner_waehlen(self):
         pfad = filedialog.askdirectory(initialdir=self.ordner.get(),
                                        title="Ordner mit Belegfotos wählen")
